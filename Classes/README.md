@@ -21,8 +21,9 @@ El borrador anterior de CL01.04.01 se conserva en [Archive](Archive/README.md); 
 | Clase | Artefacto curricular vigente | Estado del artefacto |
 |---|---|---|
 | CL02.01.01 — Necesidades y requisitos | [Plan](M02%20-%20Requisitos%20y%20drivers%20arquitect%C3%B3nicos/CL02.01.01%20-%20Necesidades%20y%20requisitos.md) | `DRAFT_FOR_REVIEW` |
+| CL02.02.01 — Drivers arquitectónicos | [Plan](M02%20-%20Requisitos%20y%20drivers%20arquitect%C3%B3nicos/CL02.02.01%20-%20Drivers%20arquitect%C3%B3nicos.md) | `DRAFT_FOR_REVIEW` |
 
-La ruta también incluye CL02.02.01 — Drivers arquitectónicos; CL02.03.01 — Escenarios de calidad; CL02.04.01 — Riesgo arquitectónico; CL02.05.01 — Generar alternativas arquitectónicas viables; y CL02.05.02 — Comparar consecuencias y registrar una decisión. Todavía no tienen plan de clase en este directorio.
+La ruta también incluye CL02.03.01 — Escenarios de calidad; CL02.04.01 — Riesgo arquitectónico; CL02.05.01 — Generar alternativas arquitectónicas viables; y CL02.05.02 — Comparar consecuencias y registrar una decisión. Todavía no tienen plan de clase en este directorio.
 
 ## Estados y avance
 
